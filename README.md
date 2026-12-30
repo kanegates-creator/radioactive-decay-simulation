@@ -9,4 +9,4 @@ and evaluate system sensitivity to variations in isotopic half-lives.
 * run python decay_kinetics_simulation.py
 
 # Purpose
-This was a simple assignment for an introductory nuclear engineering class at my university.
+Written for an introductory nuclear engineering course at Idaho State University. The results are checked by confirming that the total number of atoms stays constant.
