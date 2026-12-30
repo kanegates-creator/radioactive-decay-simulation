@@ -9,7 +9,7 @@ mass_sample = 40.0
 molar_mass_ca47 = 46.9545465
 n_avogadro = 6.0221415e23
 n0 = mass_sample * n_avogadro / molar_mass_ca47
-DaytoSec = 24 * 60 * 3600
+DaytoSec = 24 * 3600
 
 # Decay constants in s^-1
 lam = np.zeros(2)
@@ -34,7 +34,7 @@ n2_modified = (lam[0] / (lam2_modified - lam[0])) * n0 * (np.exp(-lam[0] * t) - 
 
 # Granddaughter: Ti-47 (Stable)
 n3 = n0 * (1 + (lam[0] * np.exp(-lam[1] * t) - lam[1] * np.exp(-lam[0] * t)) / (lam[1] - lam[0]))
-n3_modified = n0 * (1 + (lam[0] * np.exp(-lam2_modified * t) - lam[1] * np.exp(-lam[0] * t)) / (lam2_modified - lam[0]))
+n3_modified = n0 * (1 + (lam[0] * np.exp(-lam2_modified * t) - lam2_modified * np.exp(-lam[0] * t)) / (lam2_modified - lam[0]))
 
 # --- Graph Configuration ---
 
